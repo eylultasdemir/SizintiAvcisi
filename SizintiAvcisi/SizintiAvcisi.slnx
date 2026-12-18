@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SizintiAvcisi.Core/SizintiAvcisi.Core.csproj" />
+  <Project Path="SizintiAvcisi.WinForms/SizintiAvcisi.WinForms.csproj" />
+</Solution>
