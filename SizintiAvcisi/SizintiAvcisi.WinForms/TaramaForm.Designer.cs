@@ -40,6 +40,7 @@
             cmbRapor = new ComboBox();
             btnRaporKaydet = new Button();
             lblDurum = new Label();
+            btnYonetim = new Button();
             SuspendLayout();
             // 
             // txtKlasor
@@ -130,11 +131,21 @@
             lblDurum.Size = new Size(0, 17);
             lblDurum.TabIndex = 6;
             // 
+            // btnYonetim
+            // 
+            btnYonetim.Location = new Point(788, 58);
+            btnYonetim.Name = "btnYonetim";
+            btnYonetim.Size = new Size(83, 25);
+            btnYonetim.TabIndex = 7;
+            btnYonetim.Text = "Yönetim";
+            btnYonetim.UseVisualStyleBackColor = true;
+            // 
             // TaramaForm
             // 
             AutoScaleDimensions = new SizeF(7F, 17F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(884, 519);
+            Controls.Add(btnYonetim);
             Controls.Add(lblDurum);
             Controls.Add(btnRaporKaydet);
             Controls.Add(cmbRapor);
@@ -163,5 +174,6 @@
         private ComboBox cmbRapor;
         private Button btnRaporKaydet;
         private Label lblDurum;
+        private Button btnYonetim;
     }
 }

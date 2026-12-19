@@ -2,6 +2,7 @@
 using SizintiAvcisi.Core.Kullanicilar;
 using SizintiAvcisi.Core.Modeller;
 using SizintiAvcisi.Core.Raporlama;
+using SizintiAvcisi.Core.Servisler;
 using SizintiAvcisi.Core.Tarama;
 using SizintiAvcisi.Core.Veri;
 
@@ -11,15 +12,17 @@ namespace SizintiAvcisi.WinForms
     {
         private readonly Kullanici kullanici;
         private readonly IVeriDeposu depo;
+        private readonly KullaniciServisi servis;
         private readonly DosyaTarayici tarayici;
         private readonly List<IRaporlayici> raporlayicilar;
         private List<Bulgu> bulgular = new List<Bulgu>();
 
-        public TaramaForm(Kullanici kullanici, IVeriDeposu depo)
+        public TaramaForm(Kullanici kullanici, IVeriDeposu depo, KullaniciServisi servis)
         {
             InitializeComponent();
             this.kullanici = kullanici;
             this.depo = depo;
+            this.servis = servis;
 
             Text = "Sızıntı Avcısı - " + kullanici.KullaniciAdi + " (" + kullanici.Rol + ")";
 
@@ -42,6 +45,9 @@ namespace SizintiAvcisi.WinForms
             btnSec.Click += btnSec_Click;
             btnTara.Click += btnTara_Click;
             btnRaporKaydet.Click += btnRaporKaydet_Click;
+
+            btnYonetim.Visible = kullanici.KullaniciYonetebilirMi;
+            btnYonetim.Click += btnYonetim_Click;
         }
 
         private void btnSec_Click(object? sender, EventArgs e)
@@ -111,6 +117,14 @@ namespace SizintiAvcisi.WinForms
                     raporlayici.Yaz(bulgular, pencere.FileName);
                     lblDurum.Text = "Rapor kaydedildi.";
                 }
+            }
+        }
+
+        private void btnYonetim_Click(object? sender, EventArgs e)
+        {
+            using (YonetimForm yonetim = new YonetimForm(servis, depo))
+            {
+                yonetim.ShowDialog();
             }
         }
     }

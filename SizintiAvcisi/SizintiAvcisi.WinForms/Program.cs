@@ -20,7 +20,7 @@ namespace SizintiAvcisi.WinForms
             GirisForm giris = new GirisForm(servis);
             if (giris.ShowDialog() == DialogResult.OK)
             {
-                Application.Run(new TaramaForm(giris.GirisYapan!, depo));
+                Application.Run(new TaramaForm(giris.GirisYapan!, depo, servis));
             }
         }
     }
