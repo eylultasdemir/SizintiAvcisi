@@ -45,38 +45,39 @@
             // 
             // txtKlasor
             // 
-            txtKlasor.Location = new Point(94, 59);
+            txtKlasor.Location = new Point(20, 20);
             txtKlasor.Name = "txtKlasor";
             txtKlasor.ReadOnly = true;
-            txtKlasor.Size = new Size(110, 25);
+            txtKlasor.Size = new Size(520, 25);
             txtKlasor.TabIndex = 0;
             // 
             // btnSec
             // 
-            btnSec.Location = new Point(360, 58);
+            btnSec.Location = new Point(550, 19);
             btnSec.Name = "btnSec";
-            btnSec.Size = new Size(83, 25);
+            btnSec.Size = new Size(80, 29);
             btnSec.TabIndex = 1;
             btnSec.Text = "Seç";
             btnSec.UseVisualStyleBackColor = true;
             // 
             // btnTara
             // 
-            btnTara.Location = new Point(632, 58);
+            btnTara.Location = new Point(640, 19);
             btnTara.Name = "btnTara";
-            btnTara.Size = new Size(83, 25);
+            btnTara.Size = new Size(80, 29);
             btnTara.TabIndex = 2;
             btnTara.Text = "Tara";
             btnTara.UseVisualStyleBackColor = true;
             // 
             // lstBulgular
             // 
+            lstBulgular.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
             lstBulgular.Columns.AddRange(new ColumnHeader[] { columnHeader1, columnHeader2, columnHeader3, columnHeader4, columnHeader5 });
             lstBulgular.FullRowSelect = true;
             lstBulgular.GridLines = true;
-            lstBulgular.Location = new Point(12, 161);
+            lstBulgular.Location = new Point(20, 65);
             lstBulgular.Name = "lstBulgular";
-            lstBulgular.Size = new Size(733, 278);
+            lstBulgular.Size = new Size(850, 380);
             lstBulgular.TabIndex = 3;
             lstBulgular.UseCompatibleStateImageBehavior = false;
             lstBulgular.View = View.Details;
@@ -107,35 +108,38 @@
             // 
             // cmbRapor
             // 
+            cmbRapor.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             cmbRapor.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbRapor.FormattingEnabled = true;
-            cmbRapor.Location = new Point(154, 462);
+            cmbRapor.Location = new Point(20, 465);
             cmbRapor.Name = "cmbRapor";
-            cmbRapor.Size = new Size(134, 25);
+            cmbRapor.Size = new Size(100, 25);
             cmbRapor.TabIndex = 4;
             // 
             // btnRaporKaydet
             // 
-            btnRaporKaydet.Location = new Point(395, 461);
+            btnRaporKaydet.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+            btnRaporKaydet.Location = new Point(130, 464);
             btnRaporKaydet.Name = "btnRaporKaydet";
-            btnRaporKaydet.Size = new Size(160, 25);
+            btnRaporKaydet.Size = new Size(130, 29);
             btnRaporKaydet.TabIndex = 5;
             btnRaporKaydet.Text = "Raporu Kaydet";
             btnRaporKaydet.UseVisualStyleBackColor = true;
             // 
             // lblDurum
             // 
+            lblDurum.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
             lblDurum.AutoSize = true;
-            lblDurum.Location = new Point(606, 461);
+            lblDurum.Location = new Point(280, 470);
             lblDurum.Name = "lblDurum";
             lblDurum.Size = new Size(0, 17);
             lblDurum.TabIndex = 6;
             // 
             // btnYonetim
             // 
-            btnYonetim.Location = new Point(788, 58);
+            btnYonetim.Location = new Point(770, 19);
             btnYonetim.Name = "btnYonetim";
-            btnYonetim.Size = new Size(83, 25);
+            btnYonetim.Size = new Size(100, 29);
             btnYonetim.TabIndex = 7;
             btnYonetim.Text = "Yönetim";
             btnYonetim.UseVisualStyleBackColor = true;
