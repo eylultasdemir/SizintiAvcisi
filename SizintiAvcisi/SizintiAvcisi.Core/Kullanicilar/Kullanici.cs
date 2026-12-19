@@ -2,9 +2,12 @@
 using System;
 using System.Collections.Generic;
 using System.Text;
+using System.Text.Json.Serialization;
 
 namespace SizintiAvcisi.Core.Kullanicilar
 {
+    [JsonDerivedType(typeof(Yonetici), "yonetici")]
+    [JsonDerivedType(typeof(Gelistirici), "gelistirici")]
     public abstract class Kullanici
     {
         public string KullaniciAdi { get; }
